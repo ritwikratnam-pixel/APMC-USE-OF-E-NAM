@@ -1,4 +1,5 @@
 Constraints in the Diffusion of e-NAM and the Policy Measures
+
 A field-based research project examining the operational, institutional, financial and behavioural constraints affecting the adoption of the National Agriculture Market (e-NAM) at Pandit Jawaharlal Nehru Market Yard (Kalamna APMC), Nagpur, Maharashtra.
 Project Overview
 The National Agriculture Market (e-NAM) aims to connect agricultural markets through a unified electronic trading platform. However, the effectiveness of digital market integration depends not only on technology and infrastructure, but also on stakeholder trust, market practices, quality standardisation and the incentives of participants.
