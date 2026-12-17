@@ -8,7 +8,7 @@ The National Agriculture Market (e-NAM) aims to connect agricultural markets thr
 
 This project studies the gap between farmer registration on e-NAM and its practical use for trading at Kalamna APMC. It explores why traditional physical auctions and intermediary relationships continue to play an important role, and identifies policy measures that could support more effective digital adoption.
 
-Report
+##Report
 The complete academic report contains the literature review, research methodology, findings and suggestions, conclusion, references, data-collection questionnaire, and field-visit observations.
 
 [View the full project report]((https://github.com/ritwikratnam-pixel/APMC-USE-OF-E-NAM/blob/93f55d465f601c76595c122a7047ac57f99c90a1/Ritwik%20ratnam_26021242029_Final_Report.pdf))
